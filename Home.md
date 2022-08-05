@@ -1,7 +1,7 @@
 
 
 # Tabla de contenido
-- [Objetivos](#objetivos)
-  * [Objetivos generales](#objetivos-generales)
-  * [Objetivos especificos](#objetivos-especificos)
+- [Alcance de la practica.](#alcance-de-la-practica)
+- [Procedimiento y calculos.](#procedimiento-y-calculos)
+
 
