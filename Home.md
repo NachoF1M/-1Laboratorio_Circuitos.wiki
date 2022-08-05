@@ -1,7 +1,7 @@
 
 
 # Tabla de contenido
-- [Alcance de la practica.](#alcance-de-la-practica)
+- [Objetivos.](#objetivos)
 - [Procedimiento y calculos.](#procedimiento-y-calculos)
 
 
