@@ -1,15 +1,91 @@
-# Procedimiento 
+# Procedimiento
+## Circuito 1 
 ![image](https://user-images.githubusercontent.com/81889464/183015833-a9a45ac2-f97c-4396-b149-7afdbef1cd72.png)
 
-## Valores Circuito 1
-_R1 = 330 Ω | V1 = 3,233 V | I1 = 9,798 mA_
+### Valores 
+$R_{1} = 330 Ω$ | $V_{1} = 3,233 V$ | $I_{1} = 9,798 mA$
 
-_R2 = 1000 Ω | V2 = 1,767 V | I2 = 1,767 mA_
+$R_{2} = 1000 Ω$ | $V_{2} = 1,767 V$ | $I_{2} = 1,767 mA$
 
-_R3 = 220 Ω | V3 = 1,767 V | I3 = 8,031 mA_
+$R_{3} = 220 Ω$ | $V_{3} = 1,767 V$ | $I_{3} = 8,031 mA$
 
-_R23 = 180,328 Ω | V23 = 1,767 V | I23 = 9,798_
+$R_{23} = 180,328 Ω$ | $V_{23} = 1,767 V$ | $I_{23} = 9,798$
 
-_Rt = 510,328 Ω | Vt = 5 V | It = 9,798_
+$R_{t} = 510,328 Ω$ | $V_{t} = 5 V$ | $I_{t} = 9,798$
 
-Primero se extraen los datos relevantes del circuito como lo son las resistencias y el voltaje que es suministrado
+### Cálculos
+
+Primero se extraen los datos relevantes del circuito como lo son las resistencias y el voltaje que es suministrado, luego de esto aplicamos la reducción de resistencias utilizando las que se encuentran en paralelo:
+
+   $\frac{1}{R_{23}} = \frac{1}{R_{2}} + \frac{1}{R_{3}}$
+
+   $\frac{1}{R_{23}} = \frac{1}{1000 Ω} + \frac{1}{220 Ω}$
+   
+   $\frac{1}{R_{23}} = \frac{61}{11000} Ω $
+   
+   $R_{23}=\frac{11000}{61} Ω$
+
+   $R_{23} = 180,32787 Ω $
+
+Debido a que al unir las dos resistencias en paralelo nos da como resultado un circuito con dos resistencias en serie, sumamos ambas para obtener la resistencia total:
+
+   $R_{t} = R_{1} + R_{23}$
+
+   $R_{t} = 330 Ω + 180,32787 Ω$
+
+   $R-{t} = 510,32787 Ω$
+
+Calculamos la intensidad total utilizando la ley de Ohm:
+
+   $I_{t} = \frac{V_{t}}{R_{t}}$
+
+   $I_{t} = \frac{5 V}{510,32787 Ω}$
+
+   $I_{t} = 9,79762mA$
+
+Debido a que la resistencia $R_{1}$ y el conjunto de resistencias $R_{23}$ se encuentran en serie, las intensidades para ambas son las mismas, despues de determinar esto, calculamos los voltajes de las resistencias cuyas intensidades ya conocemos:
+
+   $V_{1} = I_{1} \cdot R_{1} $
+
+   $V_{1} = 0,00979762 A \cdot 330Ω$
+
+   $v_{1} = 3,23322V$
+   
+   $v_{23} = 0,00979762 A \cdot 180,32787Ω $
+
+   $v_{23} = 1,76678V$
+
+Al obtener el valor de el voltaje de la reduccion $V_{23}$, podemos aplicar este mismo voltaje a $V_{2}$ y a $V_{3}$ obteniendo estos voltajes podemos despejar las intensidades faltantes:
+
+  $I=\frac{V}{R}$
+
+  $I_{2}= \frac{1,76678V}{1000Ω}$
+
+  $I_{2}= 0,00176678 A$
+
+  $I_{3} = \frac{1,76678V}{220Ω}$
+  
+  $I_{3} = 0,00803082A$
+  
+Por ultimo hallamos la potencia absorbida:
+  
+  $P_{entrada} = 5V \cdot 9,797mA = 0,0439 W$
+
+  $P_{1} = 3,23V \cdot  9,797mA = 0,032 W$
+
+  $P_{2} = 1,767V \cdot 1,767mA = 0,0312W$
+
+  $P_{3} = 1,767 \cdot 8,03mA = 0,014W $
+
+
+
+
+
+ 
+   
+
+
+
+
+
+
