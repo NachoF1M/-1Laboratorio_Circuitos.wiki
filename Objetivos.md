@@ -1,5 +1,5 @@
 # Indice
-- [Inicio](https://github.com/NachoF1M/-1Laboratorio_Circuitos/wiki/Tabla-de-contenido)
+- [Inicio](https://github.com/NachoF1M/-1Laboratorio_Circuitos/wiki/Inicio)
 - [Objetivo general](#objetivo-general)
 - [Objetivos específicos](#objetivos-específicos)
 ## Objetivo general
