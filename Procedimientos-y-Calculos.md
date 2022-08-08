@@ -78,12 +78,12 @@ Por ultimo hallamos la potencia absorbida:
   $P_{3} = 1,767 \cdot 8,03mA = 0,014W $
 
 ## Simulación
-   
-![Captura de pantalla 2022-08-07 220540](https://user-images.githubusercontent.com/81889464/183332249-d96819a7-4097-4ad6-9abc-4256497bd87f.png)
 
+#### Medicion de voltaje en todos los elementos resistivos.
 
+<img src="https://user-images.githubusercontent.com/81889464/183339122-a22ccf8c-1aff-42d5-ab5d-f7507e35839b.png" alt="drawing" width="900"/>
 
+#### Medicion de corriente en todos los elementos resistivos.
 
-
-
+<img src="https://user-images.githubusercontent.com/81889464/183339441-4c59d8b3-d198-408a-b7a8-7e3e3595cdfe.jpg" alt="drawing" width="900"/>
 
