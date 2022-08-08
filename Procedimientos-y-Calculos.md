@@ -3,15 +3,15 @@
 ![image](https://user-images.githubusercontent.com/81889464/183015833-a9a45ac2-f97c-4396-b149-7afdbef1cd72.png)
 
 ### Valores 
-$R_{1} = 330 Ω$ | $V_{1} = 3,233 V$ | $I_{1} = 9,798 mA$
+$R_{1} = 330 Ω$ | $V_{1} = 3,233 V$ | $I_{1} = 9,798 mA$ | $W_{1} = 31,678 mA $ 
 
-$R_{2} = 1000 Ω$ | $V_{2} = 1,767 V$ | $I_{2} = 1,767 mA$
+$R_{2} = 1000 Ω$ | $V_{2} = 1,767 V$ | $I_{2} = 1,767 mA$ | $W_{2} = 31,215 mA $
 
-$R_{3} = 220 Ω$ | $V_{3} = 1,767 V$ | $I_{3} = 8,031 mA$
+$R_{3} = 220 Ω$ | $V_{3} = 1,767 V$ | $I_{3} = 8,031 mA$ | $W_{3} = 3,122 mA $ 
 
-$R_{23} = 180,328 Ω$ | $V_{23} = 1,767 V$ | $I_{23} = 9,798$
+$R_{23} = 180,328 Ω$ | $V_{23} = 1,767 V$ | $I_{23} = 9,798 mA$ | $W_{23} = 17,32 mA $
 
-$R_{t} = 510,328 Ω$ | $V_{t} = 5 V$ | $I_{t} = 9,798$
+$R_{t} = 510,328 Ω$ | $V_{t} = 5 V$ | $I_{t} = 9,798 mA$ |  $W_{t} = 48,988 mA $
 
 ## Cálculo 
 
@@ -49,11 +49,11 @@ Debido a que la resistencia $R_{1}$ y el conjunto de resistencias $R_{23}$ se en
 
    $V_{1} = 0,00979762 A \cdot 330Ω$
 
-   $v_{1} = 3,23322V$
+   $V_{1} = 3,23322V$
    
-   $v_{23} = 0,00979762 A \cdot 180,32787Ω $
+   $V_{23} = 0,00979762 A \cdot 180,32787Ω $
 
-   $v_{23} = 1,76678V$
+   $V_{23} = 1,76678V$
 
 Al obtener el valor de el voltaje de la reduccion $V_{23}$, podemos aplicar este mismo voltaje a $V_{2}$ y a $V_{3}$ obteniendo estos voltajes podemos despejar las intensidades faltantes:
 
@@ -69,13 +69,13 @@ Al obtener el valor de el voltaje de la reduccion $V_{23}$, podemos aplicar este
   
 Por ultimo hallamos la potencia absorbida:
   
-  $P_{entrada} = 5V \cdot 9,797mA = 0,0439 W$
+  $P_{entrada} = 5V \cdot 9,797mA = 0,0489881 W$
 
-  $P_{1} = 3,23V \cdot  9,797mA = 0,032 W$
+  $P_{1} = 3,23V \cdot  9,797mA = 0,03167786 W$
 
-  $P_{2} = 1,767V \cdot 1,767mA = 0,0312W$
+  $P_{2} = 1,767V \cdot 1,767mA = 0,0031215115684W$
 
-  $P_{3} = 1,767 \cdot 8,03mA = 0,014W $
+  $P_{3} = 1,767 \cdot 8,03mA = 0,0141886921596W $
 
 ## Simulación
 
@@ -95,8 +95,14 @@ Por ultimo hallamos la potencia absorbida:
 
 <img src="https://user-images.githubusercontent.com/81889464/183501670-343bfa79-44f2-4c1b-8347-5880d772e3f9.jpg" alt="drawing" width="900"/>
 
+## Componente practico
 
+# Circuito 2
 
+### Valores
 
+## Cálculo
+
+## Simulación
 
 
