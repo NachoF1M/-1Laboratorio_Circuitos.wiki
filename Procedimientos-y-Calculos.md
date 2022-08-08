@@ -1,5 +1,5 @@
-# Procedimiento
-## Circuito 1 
+
+# Circuito 1 
 ![image](https://user-images.githubusercontent.com/81889464/183015833-a9a45ac2-f97c-4396-b149-7afdbef1cd72.png)
 
 ### Valores 
@@ -13,7 +13,7 @@ $R_{23} = 180,328 Ω$ | $V_{23} = 1,767 V$ | $I_{23} = 9,798$
 
 $R_{t} = 510,328 Ω$ | $V_{t} = 5 V$ | $I_{t} = 9,798$
 
-### Cálculos
+## Cálculo 
 
 Primero se extraen los datos relevantes del circuito como lo son las resistencias y el voltaje que es suministrado, luego de esto aplicamos la reducción de resistencias utilizando las que se encuentran en paralelo:
 
@@ -77,7 +77,7 @@ Por ultimo hallamos la potencia absorbida:
 
   $P_{3} = 1,767 \cdot 8,03mA = 0,014W $
 
-
+##Simulación
 
 
 
