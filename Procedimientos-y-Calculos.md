@@ -77,12 +77,10 @@ Por ultimo hallamos la potencia absorbida:
 
   $P_{3} = 1,767 \cdot 8,03mA = 0,014W $
 
-##Simulación
-
-
-
- 
+## Simulación
    
+![Captura de pantalla 2022-08-07 220540](https://user-images.githubusercontent.com/81889464/183332249-d96819a7-4097-4ad6-9abc-4256497bd87f.png)
+
 
 
 
