@@ -87,3 +87,16 @@ Por ultimo hallamos la potencia absorbida:
 
 <img src="https://user-images.githubusercontent.com/81889464/183339441-4c59d8b3-d198-408a-b7a8-7e3e3595cdfe.jpg" alt="drawing" width="900"/>
 
+#### Medicion de la potencia absorbida por los elementos resistivos.
+
+<img src="https://user-images.githubusercontent.com/81889464/183501356-04ab63e1-f242-4dd9-acb3-f228ea7593aa.jpg" alt="drawing" width="900"/>
+
+#### Medicion de la potencia otorgada por la fuente de tension.
+
+<img src="https://user-images.githubusercontent.com/81889464/183501670-343bfa79-44f2-4c1b-8347-5880d772e3f9.jpg" alt="drawing" width="900"/>
+
+
+
+
+
+
