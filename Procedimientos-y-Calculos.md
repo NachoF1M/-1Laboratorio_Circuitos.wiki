@@ -137,7 +137,7 @@ $R_{56} = 3200$
 
 Luego de esto aplicamos reduccion a las resistencias en paralelo.
 
-$/frac{1}{R_{78}} = /frac{1}{33000} + /frac{1}{68000}  $
+$/frac{1}{R_{78}}=/frac{1}{33000}+/frac{1}{68000}$
 
 $/frac{1}{R_{78}} = /frac{101}{2244000} $
 
