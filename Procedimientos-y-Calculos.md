@@ -107,10 +107,14 @@ Por ultimo hallamos la potencia absorbida:
 
 ## Simulación
 
-Voltaje de cada elemento resistivo.
+#### Medicion de voltaje en todos los elementos resistivos.
 
 <img src="https://user-images.githubusercontent.com/81889464/184293729-578e5316-e103-432e-a1b0-676e0f54a37d.jpg" alt="drawing" width="900"/>
 
 <img src="https://user-images.githubusercontent.com/81889464/184295118-6749eb2d-917d-453a-89e1-ea3c7ce384fa.jpg" alt="drawing" width="900"/>
+
+#### Medicion de corriente en todos los elementos resistivos.
+
+<img src="https://user-images.githubusercontent.com/81889464/184298253-e1233a2b-e1e8-45cb-9552-93131bfddebf.png" alt="drawing" width="900"/>
 
 
