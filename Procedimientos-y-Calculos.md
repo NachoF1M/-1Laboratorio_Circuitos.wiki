@@ -117,4 +117,8 @@ Por ultimo hallamos la potencia absorbida:
 
 <img src="https://user-images.githubusercontent.com/81889464/184298253-e1233a2b-e1e8-45cb-9552-93131bfddebf.png" alt="drawing" width="900"/>
 
+<img src="https://user-images.githubusercontent.com/81889464/184300741-680fc8c7-a0f3-4fd4-87b0-aefedf326dda.jpg" alt="drawing" width="900"/>
+
+
+
 
