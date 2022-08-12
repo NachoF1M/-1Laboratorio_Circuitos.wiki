@@ -99,10 +99,18 @@ Por ultimo hallamos la potencia absorbida:
 
 # Circuito 2
 
+<img src="https://user-images.githubusercontent.com/81889464/184289683-2d822fc4-58f8-42df-8e62-0a7551fae6b5.png" alt="drawing" width="900"/>
+
 ### Valores
 
 ## Cálculo
 
 ## Simulación
+
+Voltaje de cada elemento resistivo.
+
+<img src="https://user-images.githubusercontent.com/81889464/184293729-578e5316-e103-432e-a1b0-676e0f54a37d.jpg" alt="drawing" width="900"/>
+
+<img src="https://user-images.githubusercontent.com/81889464/184295118-6749eb2d-917d-453a-89e1-ea3c7ce384fa.jpg" alt="drawing" width="900"/>
 
 
