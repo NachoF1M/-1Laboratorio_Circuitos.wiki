@@ -1,4 +1,7 @@
-| | Segundo encabezado |
-| ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| Resistencia| Voltaje | Corriente | Potencia |
+| ------------- | ------------- | ------------- | ------------- |
+|$R_{1} = 330 Ω$ | $V_{1} = 3,233 V$ | $I_{1} = 9,798 mA$ | $W_{1} = 31,678 mW $|
+|$R_{2} = 1000 Ω$ | $V_{2} = 1,767 V$ | $I_{2} = 1,767 mA$ | $W_{2} = 31,215 mW $|
+|$R_{3} = 220 Ω$ | $V_{3} = 1,767 V$ | $I_{3} = 8,031 mA$ | $W_{3} = 3,122 mW $| 
+|$R_{23} = 180,328 Ω$ | $V_{23} = 1,767 V$ | $I_{23} = 9,798 mA$ | $W_{23} = 17,32 mW $|
+|$R_{t} = 510,328 Ω$ | $V_{t} = 5 V$ | $I_{t} = 9,798 mA$ | $W_{t} = 48,988 mW $|
