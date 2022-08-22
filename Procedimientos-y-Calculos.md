@@ -99,8 +99,6 @@ Por ultimo hallamos la potencia absorbida:
 
 # Circuito 2
 
-<img src="https://user-images.githubusercontent.com/81889464/184289683-2d822fc4-58f8-42df-8e62-0a7551fae6b5.png" alt="drawing" width="900"/>
-
 ### Valores
 
 $R_{1} = 1000 Ω$ | $V_{1} = 0 V$ | $I_{1} = 0 uA$ | $W_{1} = 0 mA $ 
@@ -153,25 +151,28 @@ $R_{eq} = 26417,8217  $
 
 #### Medicion de voltaje en todos los elementos resistivos.
 
-<img src="https://user-images.githubusercontent.com/81889464/184293729-578e5316-e103-432e-a1b0-676e0f54a37d.jpg" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185832203-85aae6eb-60b6-4618-9b42-7d83c4765934.jpg" alt="drawing" width="900" />
 
-<img src="https://user-images.githubusercontent.com/81889464/184295118-6749eb2d-917d-453a-89e1-ea3c7ce384fa.jpg" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185832220-1878bb36-2c38-492c-b01c-420c2cedf240.jpg" alt="drawing" height="700"/>
 
 #### Medicion de corriente en todos los elementos resistivos.
 
-<img src="https://user-images.githubusercontent.com/81889464/184298253-e1233a2b-e1e8-45cb-9552-93131bfddebf.png" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185832414-94088d0e-9baa-4679-8e90-ee0a999a4744.jpg" alt="drawing" width="900"/>
 
-<img src="https://user-images.githubusercontent.com/81889464/184300741-680fc8c7-a0f3-4fd4-87b0-aefedf326dda.jpg" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185832421-538abf2e-ba59-40fb-98f8-894ece39e89f.jpg" alt="drawing" height="700"/>
+
+<img src="https://user-images.githubusercontent.com/81889464/185832947-8c51d361-5327-4eab-bcb3-2e0252a48131.jpg" alt="drawing" width="900"/>
+
+
 
 #### Medicion de la potencia absorbida por los elementos resistivos.
 
-<img src="https://user-images.githubusercontent.com/81889464/184352871-63da0185-2472-4e47-9e14-54c47ecd6dc6.jpg" alt="drawing" width="900"/>
-
-<img src="https://user-images.githubusercontent.com/81889464/184355652-3a0d6211-500a-4d0e-85e7-e5dce73955d9.jpg" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185832834-867bcf73-766f-4e05-a619-487ab2dbca9d.jpg" alt="drawing" width="900"/>
 
 #### Medicion de la potencia otorgada por la fuente de tension.
 
-<img src="https://user-images.githubusercontent.com/81889464/184356960-218579e5-29a9-4e05-9f2e-c846793155ae.jpg" alt="drawing" width="900"/>
+<img src="https://user-images.githubusercontent.com/81889464/185833041-c799ce17-9257-45a2-978c-1b63f4c3bbc2.jpg" alt="drawing" width="900"/>
+
 
 
 
