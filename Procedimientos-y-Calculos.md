@@ -98,54 +98,102 @@ Por ultimo hallamos la potencia absorbida:
 ## Componente practico
 
 # Circuito 2
+<img src="https://user-images.githubusercontent.com/81889464/185856134-10aab501-55e8-4e92-9531-769c59f0f97b.jpg"
+ alt="drawing" width="900"/>
 
 ### Valores
 
-$R_{1} = 1000 Ω$ | $V_{1} = 0 V$ | $I_{1} = 0 uA$ | $W_{1} = 0 mA $ 
+$R_{1} = 10 Ω$ | $V_{1} = 5 V$ | $I_{1} = 0,5 A$ | $W_{1} = 2.5 W $ 
 
-$R_{2} = 1000 Ω$ | $V_{2} = 0 V$ | $I_{2} = 0 uA$ | $W_{2} = 0 mA $
+$R_{2} = 24 Ω$ | $V_{2} = 6 V$ | $I_{2} = 0,25 A$ | $W_{2} = 1,5 W $
 
-$R_{3} = 1000 Ω$ | $V_{3} = 0 V$ | $I_{3} = 0 uA$ | $W_{3} = 0 mA $ 
+$R_{3} = 50 Ω$ | $V_{3} = 2,5 V$ | $I_{3} = 0,05 A$ | $W_{3} = 0,125 W $ 
 
-$R_{4} = 10000 Ω$ | $V_{4} = 0 V$ | $I_{4} = 0 uA$ | $W_{4} = 0 mA $
+$R_{4} = 25 Ω$ | $V_{4} = 6,25 V$ | $I_{4} = 0,25 A$ | $W_{4} = 1,5625 W $
 
-$R_{5} = 2200 Ω$ | $V_{5} = 0,416 V$ | $I_{5} = 189,266 uA$ |  $W_{5} = 78,734656 uW $
+$R_{5} = 60 Ω$ | $V_{5} = 3,75 V$ | $I_{5} = 0,0625 A$ |  $W_{5} = 0,234375 W $
 
-$R_{6} = 1000 Ω$ | $V_{6} = 0,189266 V$ | $I_{6} = 189,266 uA$ | $W_{6} = 35,82161 uW $ 
+$R_{6} = 20 Ω$ | $V_{6} = 3,75 V$ | $I_{6} = 0,1875 A$ | $W_{6} = 0,703125 W $ 
 
-$R_{7} = 33000 Ω$ | $V_{7} = 4,205 V$ | $I_{7} = 127,427 uA$ | $W_{7} = 535,830535 uW $
+$R_{7} = 20 Ω$ | $V_{7} = 4 V$ | $I_{7} = 0,2 A$ | $W_{7} = 0,8 W $
 
-$R_{8} = 68000 Ω$ | $V_{8} = 4,205 V$ | $I_{8} = 61,838 uA$ | $W_{8} = 260,02879 uW $ 
+$R_{8} = 30 Ω$ | $V_{8} = 1,5 V$ | $I_{8} = 0,05 A$ | $W_{8} = 0,075 W $ 
 
-$R_{9} = 1000 Ω$ | $V_{9} = 0,189266 V$ | $I_{9} = 189,266 uA$ | $W_{9} =  35,82161 uW $
-
-$R_{eq} = 26417,822 Ω$ | $V_{eq} = 5 V$ | $I_{eq} = 189,266 uA$ |  $W_{t} = 946,33 uW $
+$R_{eq} = 30 Ω$ | $V_{eq} = 15 V$ | $I_{eq} = 0,5 A$ |  $W_{t} = 7,5 W $
 
 
 
 ## Cálculo
 
-Primero sumamos las resistencias que se encuentran en serie como lo son la resistencias $R_{14}$,  $R_{23}$ , $R_{56}$
+Primero aplicamos reduccion de resistencias $R_{5}$ y $R_{6}$
 
-$R_{14} = 11000$
+$R_{56} = \frac{60Ω \cdot 20Ω}{60Ω + 20Ω}$
 
-$R_{23} = 2000$
+Luego de esto queda una resitencia en serie de $15Ω$ en serie con $R_{4}$ por lo cual las sumamos
 
-$R_{56} = 3200$
+$R_{456} = 40Ω$
 
-Luego de esto aplicamos reduccion a las resistencias en paralelo.
+$R_{38} = 80Ω$
 
-$/frac{1}{R_{78}}=/frac{1}{33000}+/frac{1}{68000}$
+Aplicamos reduccion de resistencias en $R_{7}$ Y $R_{8}$
 
-$/frac{1}{R_{78}} = /frac{101}{2244000} $
+$R_{78} = \frac{20Ω \cdot 80Ω}{20Ω + 80Ω} = \frac{1600}{100} = 16Ω$
 
-$R_{78} = /frac{2244000}{101} $
+Sumamos $R_{78}$ Y $R_{2}$ ya que se encuentran en serie
 
-$R_{78} = 22217,82178 $
+$R_{278} = 16Ω + 24Ω = 40Ω$
 
-Luego debido a que la resistencia $R_{56}$ , la resistencia $R_{78}$ y $R_{9}$ estan en serie, se suman, esto nos da la resistencia equivalente.
+Aplicamos reduccion de resistencias entre las resistencias resultantes $R_{456}$ Y $R_{278}$
 
-$R_{eq} = 26417,8217  $
+$R_{2456782} = \frac{40Ω \cdot 40Ω}{40Ω + 40Ω} = \frac{1600}{80} = 20Ω$
+
+Las resistencias $R_{1}$ y la resistencia antes calculada se encuentran en serie, por lo que se suman
+
+$R_{eq} = 10Ω + 20Ω = 30Ω$ 
+
+Con el circuito ya simplificado hallamos la intensidad de $R_{eq}$
+
+$I_{t} = \frac{15}{30} = 0,5A$
+
+Con el principio de division de corriente encontramos la intensidad en el resto del circuito, ya que ya hallamos $I_{t}$ y por consecuente $I_{1}$
+
+$I_{2378} = \frac{1}{2} \cdot \frac{40}{24+16+40}$
+
+$I_{2378} = \frac{1}{4} = 0,25A$ 
+
+Aplicamos de nuevo el principio de division de corriente para conocer el acorriente de $R_{3}$ y $R_{8}$
+ 
+$I_{38} = \frac{1}{4} \cdot \frac{20}{50+30+20}$
+
+$I_{38} = \frac{1}{20} = 0,05A$
+
+Para hallar la corriente de $R_{456}$ es necesario aplicar division de corriente
+
+$I_{456} = \frac{1}{2} \cdot \frac{40}{40}$
+
+Debido a que $R_{4}$ y $R_{56}$ se encuentran en serie por lo cual tienen la misma corriente, ademas sabemos que $R_{5}$ y $R_{6}$ se encuentran en paralelo, por lo cual calculando $V_{56}$ podemos saber el voltaje de ambas resistencias
+
+$V_{56} = 0,25 \cdot 15Ω = 3,75$
+
+Ahora calculamos la intensidad de $R_{7}$ gracias a la ley de conservacion
+
+$R_{7} = \frac{1}{4} - \frac{1}{20} = 0,2A$
+
+Pra finalizar hallamos los valores faltantes por medio de la ley de Ohm.
+
+$I_{5} =  \frac{3,75V}{60Ω} = 0,0625A$
+
+$I_{6} = \frac{3,75V}{20Ω} = 0,1875A$
+
+$V_{7} = 20Ω \cdot 0,2A = 4V$
+
+$V_{1} = 10Ω \cdot 0,5A = 5V$
+
+$V_{2} = 24Ω \cdot 0,25A = 6V$
+
+$V_{3} = 50Ω \cdot 0,05A = 2.5V$
+
+$V_{4} = 25Ω \cdot 0,25A = 6,25V$
 
 ## Simulación
 
