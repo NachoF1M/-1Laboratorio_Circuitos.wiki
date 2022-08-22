@@ -179,7 +179,7 @@ Ahora calculamos la intensidad de $R_{7}$ gracias a la ley de conservacion
 
 $R_{7} = \frac{1}{4} - \frac{1}{20} = 0,2A$
 
-Pra finalizar hallamos los valores faltantes por medio de la ley de Ohm.
+Hallamos los valores faltantes por medio de la ley de Ohm.
 
 $I_{5} =  \frac{3,75V}{60Ω} = 0,0625A$
 
@@ -194,6 +194,26 @@ $V_{2} = 24Ω \cdot 0,25A = 6V$
 $V_{3} = 50Ω \cdot 0,05A = 2.5V$
 
 $V_{4} = 25Ω \cdot 0,25A = 6,25V$
+
+Para finalizar hallamos las potancias de cada resistencia
+
+$P_{1} = 5 \cdot 0,5 = 2,5W$
+
+$P_{2} = 6 \cdot 0,25 = 1,5W$
+
+$P_{3} = 2,5 \cdot 0,05 = 0,125W$
+
+$P_{4} = 6,25 \cdot 0,25 = 1,5625W$
+
+$P_{5} = 3,75 \cdot 0,0625 = 0,234375W$
+
+$P_{6} = 3,75 \cdot 0,1875 = 0,703125W$
+
+$P_{7} = 4 \cdot 0,2 = 0,8W$
+
+$P_{8} = 1,5 \cdot 0,05 = 0,075W$
+
+$P_{eq} = 15 \cdot 0,5 = 7,5W$
 
 ## Simulación
 
