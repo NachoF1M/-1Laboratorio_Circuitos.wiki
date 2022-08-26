@@ -241,7 +241,17 @@ $P_{eq} = 15 \cdot 0,5 = 7,5W$
 
 <img src="https://user-images.githubusercontent.com/81889464/185833041-c799ce17-9257-45a2-978c-1b63f4c3bbc2.jpg" alt="drawing" width="900"/>
 
+![WhatsApp Image 2022-08-26 at 8 16 59 AM](https://user-images.githubusercontent.com/81889464/186912692-c0a09f3c-d349-4b3a-ae74-c623e0c5406a.jpeg)
+![WhatsApp Image 2022-08-26 at 8 17 21 AM](https://user-images.githubusercontent.com/81889464/186912707-c10744b0-3d5e-4d83-b029-2b27fe462aae.jpeg)
+![WhatsApp Image 2022-08-26 at 8 16 49 AM](https://user-images.githubusercontent.com/81889464/186912713-21aabe3d-c276-4efa-8960-f229ea4cc14c.jpeg)
 
+![WhatsApp Image 2022-08-26 at 8 16 34 AM](https://user-images.githubusercontent.com/81889464/186912735-1768e6f9-1030-460f-bb1f-c093643ab9dd.jpeg)
 
+![WhatsApp Image 2022-08-26 at 8 16 18 AM](https://user-images.githubusercontent.com/81889464/186912743-ab605026-2d50-488a-99da-a15d067edb84.jpeg)
 
+![WhatsApp Image 2022-08-26 at 8 15 47 AM](https://user-images.githubusercontent.com/81889464/186912762-4d0af401-be8b-4f69-80f0-67b2901b84ae.jpeg)
+![WhatsApp Image 2022-08-26 at 8 15 21 AM](https://user-images.githubusercontent.com/81889464/186912784-5c0d8ccd-a40f-4653-bf10-29bfcf89be5a.jpeg)
+![WhatsApp Image 2022-08-26 at 8 15 02 AM](https://user-images.githubusercontent.com/81889464/186912807-6b228f6a-1990-4eb3-96ec-843f157d6527.jpeg)
+
+![WhatsApp Image 2022-08-26 at 8 14 44 AM](https://user-images.githubusercontent.com/81889464/186912823-14ae4d1b-c280-4747-850b-e7b0db22ed84.jpeg)
 
